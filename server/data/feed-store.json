@@ -1,0 +1,276 @@
+{
+  "posts": [
+    {
+      "id": "v-bj-1",
+      "title": "北京一日暴走：故宫 + 天坛怎么排不累",
+      "city": "北京",
+      "spotIds": [
+        "bj-gugong",
+        "bj-tiantan"
+      ],
+      "foods": [
+        "四季民福烤鸭",
+        "老北京炸酱面"
+      ],
+      "tips": [
+        "故宫早场入园",
+        "午后去天坛避开高峰"
+      ],
+      "author": "阿柚旅拍",
+      "likes": 2891,
+      "videoTitle": "北京 故宫 天坛 一日游",
+      "tags": [
+        "历史",
+        "拍照",
+        "地标"
+      ],
+      "budget": "comfort",
+      "crowd": "friends",
+      "comments": [
+        {
+          "id": "c-bj-1",
+          "author": "北方小赵",
+          "content": "跟着这条线走真的顺，拍照也很出片。",
+          "createdAt": "2026-04-12T08:30:00.000Z",
+          "parentId": null
+        },
+        {
+          "id": "c-bj-2",
+          "author": "慢游玩家",
+          "content": "故宫里最好带水，步行量不小。",
+          "createdAt": "2026-04-12T10:00:00.000Z",
+          "parentId": null
+        }
+      ]
+    },
+    {
+      "id": "v-sh-1",
+      "title": "魔都夜游：外滩夜景 + 豫园美食",
+      "city": "上海",
+      "spotIds": [
+        "sh-thebund",
+        "sh-yuyuan"
+      ],
+      "foods": [
+        "南翔小笼",
+        "生煎包"
+      ],
+      "tips": [
+        "黄昏先去外滩",
+        "晚饭后逛豫园夜景"
+      ],
+      "author": "小鹿看城",
+      "likes": 3520,
+      "videoTitle": "上海 外滩 豫园 夜景 美食",
+      "tags": [
+        "夜景",
+        "美食",
+        "城市漫步"
+      ],
+      "budget": "comfort",
+      "crowd": "couple",
+      "comments": [
+        {
+          "id": "c-sh-1",
+          "author": "糯米糍",
+          "content": "这个顺序很合理，地铁也方便。",
+          "createdAt": "2026-04-11T12:30:00.000Z",
+          "parentId": null
+        },
+        {
+          "id": "c-sh-2",
+          "author": "花卷同学",
+          "content": "豫园人多，建议错峰。",
+          "createdAt": "2026-04-11T13:00:00.000Z",
+          "parentId": null
+        }
+      ]
+    },
+    {
+      "id": "v-hz-1",
+      "title": "杭州松弛感半日：灵隐寺 + 西湖",
+      "city": "杭州",
+      "spotIds": [
+        "hz-lingyin",
+        "hz-westlake"
+      ],
+      "foods": [
+        "龙井虾仁",
+        "片儿川"
+      ],
+      "tips": [
+        "灵隐寺上午去",
+        "下午西湖环湖慢走"
+      ],
+      "author": "饭饭出发",
+      "likes": 1902,
+      "videoTitle": "杭州 灵隐寺 西湖 慢游",
+      "tags": [
+        "松弛",
+        "亲子",
+        "自然"
+      ],
+      "budget": "economy",
+      "crowd": "family",
+      "comments": [
+        {
+          "id": "c-hz-1",
+          "author": "小木船",
+          "content": "节奏舒服，适合带父母。",
+          "createdAt": "2026-04-10T09:00:00.000Z",
+          "parentId": null
+        },
+        {
+          "id": "c-hz-2",
+          "author": "江南路人",
+          "content": "西湖傍晚太美了。",
+          "createdAt": "2026-04-10T10:40:00.000Z",
+          "parentId": null
+        }
+      ]
+    },
+    {
+      "id": "v-cd-1",
+      "title": "成都打卡：熊猫基地 + 锦里夜游",
+      "city": "成都",
+      "spotIds": [
+        "cd-panda",
+        "cd-jinli"
+      ],
+      "foods": [
+        "火锅",
+        "钵钵鸡",
+        "三大炮"
+      ],
+      "tips": [
+        "熊猫基地尽量早到",
+        "晚饭后逛锦里更有氛围"
+      ],
+      "author": "川川旅行志",
+      "likes": 4120,
+      "videoTitle": "成都 熊猫基地 锦里 一日游",
+      "tags": [
+        "网红",
+        "亲子",
+        "小吃"
+      ],
+      "budget": "premium",
+      "crowd": "friends",
+      "comments": [
+        {
+          "id": "c-cd-1",
+          "author": "芝士莓莓",
+          "content": "熊猫真的可爱，早上状态最好。",
+          "createdAt": "2026-04-08T11:10:00.000Z",
+          "parentId": null
+        },
+        {
+          "id": "c-cd-2",
+          "author": "晚饭吃啥",
+          "content": "锦里晚上很热闹。",
+          "createdAt": "2026-04-08T12:30:00.000Z",
+          "parentId": null
+        }
+      ]
+    }
+  ],
+  "reactions": {},
+  "impressions": {
+    "sess-1776409199581-qtyfcztz": {
+      "v-cd-1": 3,
+      "v-sh-1": 3,
+      "v-bj-1": 3,
+      "v-hz-1": 3
+    }
+  },
+  "behaviorLogs": {
+    "sess-1776409199581-qtyfcztz": [
+      {
+        "kind": "city",
+        "value": "成都",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776409200603
+      },
+      {
+        "kind": "city",
+        "value": "上海",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776409200603
+      },
+      {
+        "kind": "city",
+        "value": "北京",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776409200603
+      },
+      {
+        "kind": "city",
+        "value": "杭州",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776409200603
+      },
+      {
+        "kind": "city",
+        "value": "成都",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776414398355
+      },
+      {
+        "kind": "city",
+        "value": "上海",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776414398355
+      },
+      {
+        "kind": "city",
+        "value": "北京",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776414398355
+      },
+      {
+        "kind": "city",
+        "value": "杭州",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776414398355
+      },
+      {
+        "kind": "city",
+        "value": "成都",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776415394766
+      },
+      {
+        "kind": "city",
+        "value": "上海",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776415394766
+      },
+      {
+        "kind": "city",
+        "value": "北京",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776415394766
+      },
+      {
+        "kind": "city",
+        "value": "杭州",
+        "weight": -0.03,
+        "source": "impression",
+        "ts": 1776415394766
+      }
+    ]
+  },
+  "settings": {},
+  "dislikes": {}
+}
